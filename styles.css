@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: orange;
+}
+
+input {
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+button {
+  background-color: rgb(255, 121, 72);
+  color: white;
+  padding: 10px;
+  width: 100px;
+  border: 2px solid white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: orangered;
+}
+
+table {
+  border-collapse: collapse;
+  text-align: left;
+  margin-top: 10px;
+  color: black;
+}
+
+thead th {
+  background: rgb(255, 178, 91);
+  padding: 8px 10px;
+  border: 1px solid black;
+}
+
+tbody td {
+  border: 1px solid black;
+  padding: 8px;
+}
+
+#message {
+  color: green;
+  font: bold;
+}

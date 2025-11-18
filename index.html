@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Food Order Project</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <h1>Food Order Tracker</h1>
+    <div>
+    <input type="text" id="food-name" placeholder="Enter food name" />
+    <input type="number" id="food-quantity" placeholder="Quantity (1-10)" />
+    </div>
+    <button onclick="addOrder()">Add Order</button>
+    <p id="message"></p>
+    <table id="foodList">
+      <thead>
+        <tr>
+          <th>Food Items</th>
+          <th>Quantity</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr></tr>
+      </tbody>
+    </table>
+  </body>
+</html>
